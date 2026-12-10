@@ -37,5 +37,14 @@ This project analyzes customer reviews of Econo Lodge Kansas City Downtown North
 The project proposes operational improvements, automated customer feedback monitoring, and a RAG-based decision-support system to improve customer satisfaction and strengthen the hotel's online reputation.
 
 ## Repository Contents
+## Repository Contents
 
+| Unit | Analytical Method | Notebook |
+|---|---|---|
+| Unit 2 | Exploratory Text Analysis | [View Notebook](Unit%202%20assignment.ipynb) |
+| Unit 3 | Named Entity Recognition | [View Notebook](Unit%203%20Assignment.ipynb) |
+| Unit 4 | Sentiment Analysis | [View Notebook](Unit%204%20Assignment.ipynb) |
+| Unit 5 | Topic Modeling | [View Notebook](Unit%205%20Assignment%20%281%29.ipynb) |
+| Unit 6 | Text Summarization | [View Notebook](Unit%206%20Assignment%20%281%29.ipynb) |
+| Unit 7 | Retrieval-Augmented Generation | [View Notebook](Unit%207%20Assignment%20%281%29.ipynb) |
 
