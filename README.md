@@ -48,5 +48,10 @@ The project proposes operational improvements, automated customer feedback monit
 | Unit 6 | Text Summarization | [View Notebook](Unit%206%20Assignment%20%281%29.ipynb) |
 | Unit 7 | Retrieval-Augmented Generation | [View Notebook](Unit%207%20Assignment%20%281%29.ipynb) |
 
-| Dataset |
+## Dataset
+
+The dataset contains 200 Google reviews of Econo Lodge
+Kansas City Downtown North, collected using Apify.
+
+[Download Dataset](reviews.csv)
 
