@@ -59,26 +59,28 @@ Combining both types of data provides a more comprehensive understanding of cust
 These limitations should be considered when interpreting the analytical results and developing business recommendations.
 
 
-## Analytical Methods
+## 3. Executive Summary
 
-- Exploratory Text Analysis
-- Named Entity Recognition (NER)
-- Sentiment Analysis
-- Topic Modeling
-- Extractive and Abstractive Text Summarization
-- Retrieval-Augmented Generation (RAG)
+This project combines statistical analysis and Natural Language Processing (NLP) to evaluate customer experiences at Econo Lodge Kansas City Downtown North.
 
-## Key Findings
+The analysis of 200 customer reviews revealed an average rating of 2.64 out of 5, with 54% of reviews receiving one or two stars. Cleanliness, maintenance, customer service, and safety emerged as important operational challenges, while customer experiences showed substantial inconsistency.
 
-- Average sample rating: 2.64 out of 5.
-- 54% of reviews received one or two stars.
-- Cleanliness, maintenance, customer service, and safety emerged as important operational challenges.
-- Customer experiences showed substantial inconsistency.
+### Analytical Framework
 
-## Business Applications
+| Unit | Analytical Technique | Business Objective |
+|---|---|---|
+| 2 | Exploratory Text Analysis | Identify recurring customer concerns |
+| 3 | Named Entity Recognition | Extract relevant entities from customer feedback |
+| 4 | Sentiment Analysis | Evaluate customer satisfaction and emotional polarity |
+| 5 | Topic Modeling | Identify recurring operational themes |
+| 6 | Text Summarization | Condense customer feedback into actionable information |
+| 7 | Retrieval-Augmented Generation | Support management through evidence-based queries |
 
-The project proposes operational improvements, automated customer feedback monitoring, and a RAG-based decision-support system to improve customer satisfaction and strengthen the hotel's online reputation.
+The combination of these techniques provides a comprehensive understanding of customer experiences, moving beyond traditional numerical ratings to identify the underlying reasons for customer dissatisfaction.
 
+The findings can support hotel management in prioritizing operational improvements, monitoring customer feedback, improving service consistency, and strengthening the hotel's online reputation.
+
+The following sections describe the methodology, results, visualizations, and business implications of each analytical technique.
 
 ## Repository Contents
 
