@@ -173,7 +173,7 @@ These initial findings establish the foundation for the more advanced analytical
 
 ### Notebook Reference
 
-All original visualizations, statistical outputs, and Python code are available in the Unit 2 notebook, accessible through the Repository Contents section below.
+All original visualizations, statistical outputs, and Python code are available in the Unit 2 notebook, accessible through the Repository Contents section above.
 
 The notebook includes:
 
