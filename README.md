@@ -93,6 +93,98 @@ The following sections describe the methodology, results, visualizations, and bu
 | Unit 6 | Text Summarization | [View Notebook](Unit%206%20Assignment%20%281%29.ipynb) |
 | Unit 7 | Retrieval-Augmented Generation | [View Notebook](Unit%207%20Assignment%20%281%29.ipynb) |
 
+## 4. Exploratory Text Analysis (Unit 2)
+
+### Methodology
+
+The exploratory analysis was conducted using Python, Pandas, Matplotlib, Seaborn, and NLTK.
+
+The analysis included numerical rating distributions, monthly review activity, review length statistics, word frequency analysis, and word occurrence visualization.
+
+Text preprocessing included lowercasing, punctuation removal, tokenization, and English stop-word removal.
+
+### Rating Distribution
+
+| Star Rating | Number of Reviews | Percentage |
+|---|---:|---:|
+| 1 star | 84 | 42% |
+| 2 stars | 24 | 12% |
+| 3 stars | 19 | 9.5% |
+| 4 stars | 27 | 13.5% |
+| 5 stars | 46 | 23% |
+| Total | 200 | 100% |
+
+The rating distribution reveals substantial customer dissatisfaction, with 54% of reviews receiving one or two stars. However, 23% of customers provided five-star ratings, suggesting considerable inconsistency in guest experiences.
+
+Management should investigate the differences between positive and negative experiences to identify operational practices that contribute to customer satisfaction.
+
+### Monthly Review Activity
+
+Monthly review activity fluctuated throughout the period between April 2024 and October 2026.
+
+Monitoring review activity over time can help management identify periods that require further investigation. However, review volume alone does not establish whether customer satisfaction improved or declined.
+
+### Review Length Analysis
+
+| Statistic | Number of Words |
+|---|---:|
+| Written reviews | 126 |
+| Mean | 62.39 |
+| Standard deviation | 88.07 |
+| Minimum | 1 |
+| First quartile | 14 |
+| Median | 33 |
+| Third quartile | 75.75 |
+| Maximum | 581 |
+
+The distribution is positively skewed, with most customers providing relatively short comments and a small number writing substantially longer reviews.
+
+The difference between the mean and median demonstrates that long reviews influence the average review length.
+
+Longer reviews may provide more detailed information about guest experiences, making text summarization particularly valuable for hotel management.
+
+### Word Frequency Analysis
+
+The most frequently occurring words include room, hotel, get, place, like, TV, rooms, back, clean, and would.
+
+The dominance of room-related terminology suggests that the physical accommodation experience is a central component of customer feedback.
+
+References to cleanliness and televisions also highlight specific operational areas that management should investigate through more advanced text analytics techniques.
+
+Word frequency alone does not determine whether customers discuss these subjects positively or negatively. Therefore, sentiment analysis and topic modeling are necessary to provide additional context.
+
+### Word Occurrence Heatmap
+
+The heatmap illustrates the presence of frequently occurring terms across individual customer reviews.
+
+This visualization helps identify recurring vocabulary and potential relationships between commonly discussed subjects.
+
+### Business Implications
+
+The exploratory analysis provides several initial recommendations for hotel management:
+
+- Investigate the operational causes of low customer ratings.
+- Improve consistency in room quality and guest experiences.
+- Examine customer feedback related to cleanliness and room amenities.
+- Monitor monthly review activity alongside customer satisfaction indicators.
+- Use automated text analytics to process detailed customer complaints more efficiently.
+
+These initial findings establish the foundation for the more advanced analytical techniques presented in the following sections.
+
+### Notebook Reference
+
+All original visualizations, statistical outputs, and Python code are available in the Unit 2 notebook, accessible through the Repository Contents section below.
+
+The notebook includes:
+
+- Rating distribution chart.
+- Monthly review activity chart.
+- Review length distribution.
+- Top 10 most frequent words.
+- Word occurrence heatmap.
+
+
+
 ## Dataset
 
 The dataset contains 200 Google reviews of Econo Lodge
